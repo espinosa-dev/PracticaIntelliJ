@@ -1,5 +1,10 @@
 public class Main {
     public static void main(String[] args) {
         System.out.println("¡Hola desde IntelliJ y Git!");
+        mostrarSaludo("Pablo");
+    }
+    public static void mostrarSaludo(String nombre) {
+        System.out.println("¡Hola, " + nombre + "! Bienvenido al proyecto.");
+        System.out.println("Nuevo cambio en la rama NuevaRama");
     }
 }
